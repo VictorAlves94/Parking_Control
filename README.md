@@ -70,9 +70,9 @@ No arquivo application.properties:
 
 spring.datasource.url=jdbc:mysql://localhost/parking-controlDb?createDatabaseIfNotExist=true&useSSL=false
 
-spring.datasource.username=root
+spring.datasource.username=${DB_USERNAME}
 
-spring.datasource.password=sua_senha
+spring.datasource.password=${DB_PASSWORD}
 
 spring.jpa.hibernate.ddl-auto=update
 
